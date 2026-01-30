@@ -49,7 +49,7 @@ If you want exact rationals or infinite precision, this is not the right tool.
 ## Basic usage
 
 ```cpp
-#include "decimal_float.hpp"
+#include "DecimalFloat.h"
 
 using Dec = DecimalFloat<int32_t, int64_t>;
 
